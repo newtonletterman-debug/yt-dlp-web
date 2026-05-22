@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YT Downloader</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>YT Downloader</h1>
+
+    <p>Télécharge YouTube en MP3 ou MP4</p>
+
+    <form method="POST">
+
+        <input
+            type="text"
+            name="url"
+            placeholder="Colle un lien YouTube..."
+            required
+        >
+
+        <div class="buttons">
+
+            <button type="submit"
+                    name="format"
+                    value="mp3">
+
+                MP3
+
+            </button>
+
+            <button type="submit"
+                    name="format"
+                    value="mp4">
+
+                MP4
+
+            </button>
+
+        </div>
+
+    </form>
+
+</div>
+
+</body>
+</html>
